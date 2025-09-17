@@ -1,0 +1,62 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+    background-image: url(https://wallpaperbat.com/img/395638-beautiful-dark-wallpaper-top-free-beautiful-dark-background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#main form{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+width: 100%;
+gap: 10px;
+}
+#main{
+  border: 2px solid white;
+box-shadow: 0 0 50px white;
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  width: 70vw;
+  height: 80vh;
+  display: flex;
+justify-content: space-around;
+align-items: center;
+flex-direction: column;
+}
+h1{
+  color: white;
+
+}
+input{
+  width: 70%;
+  box-shadow: 0 0 50px white;
+  border: none;
+  border-radius: 20px;
+  height: 40px;
+  padding-left: 20px;
+  font-size: 20px;
+  color: blue;
+  font-weight: 700;
+  font-family: 'Courier New', Courier, monospace;
+}
+button{
+  background-color: #000C12;
+  border: none;
+  width: 120px;
+  height: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 50px #1190cf;
+}
